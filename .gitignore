@@ -1,0 +1,15 @@
+target/
+.classpath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+*.log
+.DS_Store
+Thumbs.db
+application-local.properties
+.env
+.terraform/
+*.tfstate
+*.tfstate.backup
+infra/terraform/terraform.tfvars
